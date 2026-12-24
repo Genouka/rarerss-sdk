@@ -1,0 +1,25 @@
+RareRSS SDK
+Copyright 2026 秋冥散雨_Genouka
+
+Required Notice: Copyright 2026 秋冥散雨_Genouka
+
+This repository is source-available, not open source. It is licensed under the
+PolyForm Noncommercial License 1.0.0 and the PolyForm Perimeter License 1.0.1,
+cumulatively. Where the two licenses differ, the more restrictive requirement
+controls. Full license texts are in LICENSE,
+LICENSE-PolyForm-Noncommercial-1.0.0.md and
+LICENSE-PolyForm-Perimeter-1.0.1.md.
+
+除非另有说明，本仓库内容（包括源代码与构建脚本）的版权归
+秋冥散雨_Genouka 所有。
+
+Third-party dependencies:
+- kotlinx-serialization-json 1.7.3
+  Apache License 2.0 — https://github.com/Kotlin/kotlinx.serialization
+- kotlinx-coroutines-core 1.8.1
+  Apache License 2.0 — https://github.com/Kotlin/kotlinx.coroutines
+- JUnit 4.13.2 (test only, not distributed)
+  Eclipse Public License 1.0 — https://junit.org/junit4/
+
+Android SDK / AIDL interfaces are provided by the Android platform and are not
+redistributed by this repository.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 仅保证依赖本 SDK 的应用能找到 Rare RSS 宿主服务；权限仍由接入应用自行声明。 -->
+    <queries>
+        <package android:name="com.genouka.rarerss.watch" />
+    </queries>
+</manifest>
