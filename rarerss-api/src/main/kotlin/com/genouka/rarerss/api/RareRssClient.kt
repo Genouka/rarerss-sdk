@@ -23,9 +23,10 @@ import kotlin.coroutines.resumeWithException
 /**
  * Rare RSS 外部 API 客户端。
  *
- * 使用前先在接入应用清单声明所需权限（并按需在运行时请求），再
- * [RareRssClient.connect] 绑定宿主服务。权限不足、应用内授权被撤销、服务断开或超时
- * 都以 [RareRssException] 抛出，code 见 [RareRssApiContract]。
+ * 使用前先在接入应用清单声明所需权限（仅用于被 Rare RSS 发现申请的能力，无需申请系统
+ * 运行时权限），再 [RareRssClient.connect] 绑定宿主服务。Rare RSS 自行保存按应用授权，
+ * 与安装顺序和系统运行时权限状态无关；授权不足、应用内授权被撤销、服务断开或超时都以
+ * [RareRssException] 抛出，code 见 [RareRssApiContract]。
  *
  * 所有方法都可能执行 binder 事务；异步方法（[addFeed]、[refreshFeeds]）不会阻塞调用线程。
  */

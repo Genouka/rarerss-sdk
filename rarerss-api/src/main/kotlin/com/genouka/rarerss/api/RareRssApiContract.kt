@@ -27,7 +27,10 @@ object RareRssApiContract {
     /** 仅客户端本地使用的错误码：未绑定、服务断开或超时。 */
     const val RESULT_UNAVAILABLE = -1
 
-    /** 能力名与手表宿主的自定义危险权限。 */
+    /**
+     * 能力名与手表宿主的自定义权限。权限声明用于发现调用方（`requestedPermissions`）与旧版兼容；
+     * 实际授权由 Rare RSS 自管，不依赖系统运行时权限状态。
+     */
     const val CAPABILITY_READ = "read"
     const val CAPABILITY_MANAGE = "manage"
     const val CAPABILITY_SCHEDULE = "schedule"
